@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+psycopg2-binary
+
+# Note: This project requires PostgreSQL to be installed on your system.
+# Download and install from: https://www.postgresql.org/download/
