@@ -1,0 +1,6 @@
+2025-06-25 20:08:27,236 - INFO - Converted: excel_files\poc spreadsheet.xlsx [Sheet: Sheet1] -> temp_csv\poc_spreadsheet_sheet1.csv
+2025-06-25 20:08:27,473 - INFO -  Created new table: uploaded_table_poc_spreadsheet_sheet1
+2025-06-25 20:08:28,500 - INFO -  Uploaded: temp_csv\poc_spreadsheet_sheet1.csv -> uploaded_table_poc_spreadsheet_sheet1
+2025-06-25 20:09:03,869 - INFO - Converted: excel_files\poc spreadsheet.xlsx [Sheet: Sheet2] -> temp_csv\poc_spreadsheet_sheet2.csv
+2025-06-25 20:09:04,026 - INFO -  Created new table: uploaded_table_poc_spreadsheet_sheet2
+2025-06-25 20:09:04,784 - INFO -  Uploaded: temp_csv\poc_spreadsheet_sheet2.csv -> uploaded_table_poc_spreadsheet_sheet2

@@ -1,0 +1,2 @@
+2025-06-22 21:55:08,161 - INFO - Converted: excel_files\customers500000.xlsx [Sheet: customers500000] -> temp_csv\customers500000_customers500000.csv
+2025-06-22 21:55:11,130 - INFO -  Uploaded: temp_csv\customers500000_customers500000.csv -> uploaded_table_customers500000_customers500000

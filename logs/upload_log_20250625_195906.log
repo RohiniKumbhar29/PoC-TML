@@ -1,0 +1,3 @@
+2025-06-25 20:00:04,603 - INFO - Converted: excel_files\poc spreadsheet (1).xlsx [Sheet: Sheet1] -> temp_csv\poc_spreadsheet_1__sheet1.csv
+2025-06-25 20:00:05,558 - INFO -  Uploaded: temp_csv\poc_spreadsheet_1__sheet1.csv -> uploaded_table_poc_spreadsheet_1__sheet1
+2025-06-25 20:00:40,088 - ERROR -  Failed to convert excel_files\poc spreadsheet (1).xlsx [Sheet: Sheet2]: 'int' object has no attribute 'strip'

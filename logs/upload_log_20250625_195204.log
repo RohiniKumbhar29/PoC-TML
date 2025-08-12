@@ -1,0 +1,4 @@
+2025-06-25 19:52:59,743 - ERROR -  Failed to convert excel_files\poc spreadsheet.xlsx [Sheet: customers-100000]: 'int' object has no attribute 'strip'
+2025-06-25 19:53:35,315 - INFO - Converted: excel_files\poc spreadsheet.xlsx [Sheet: Sheet1] -> temp_csv\poc_spreadsheet_sheet1.csv
+2025-06-25 19:53:35,504 - INFO -  Created new table: uploaded_table_poc_spreadsheet_sheet1
+2025-06-25 19:53:36,448 - INFO -  Uploaded: temp_csv\poc_spreadsheet_sheet1.csv -> uploaded_table_poc_spreadsheet_sheet1
